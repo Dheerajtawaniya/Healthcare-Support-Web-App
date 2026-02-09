@@ -14,3 +14,32 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+
+#  Healthcare Support Web App
+
+A React-based healthcare support web application that helps users get instant answers to basic healthcare-related questions using **Google Gemini AI API**.
+
+---
+
+##  Features
+
+-  AI-powered healthcare chatbot
+-  Uses Google Gemini API for smart responses
+-  Built with React + Vite
+-  Simple and user-friendly UI
+-  Environment variables used for API security
+
+---
+
+##  Tech Stack
+
+- React.js
+- Vite
+- JavaScript
+- HTML5 & CSS3
+- Google Gemini API
+
+
+
